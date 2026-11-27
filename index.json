@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-10-27T00:01:48.378Z",
+  "updatedAt": "2026-11-27T03:10:37.345Z",
   "latest": {
     "activeBranches": 3295,
-    "file": "snapshots/2026-10-23.txt",
-    "registerDate": "2026-10-23"
+    "file": "snapshots/2026-11-27.txt",
+    "registerDate": "2026-11-27"
   },
   "snapshots": [
     {
@@ -30,6 +30,11 @@
       "activeBranches": 3295,
       "file": "snapshots/2026-10-23.txt",
       "registerDate": "2026-10-23"
+    },
+    {
+      "activeBranches": 3295,
+      "file": "snapshots/2026-11-27.txt",
+      "registerDate": "2026-11-27"
     }
   ]
 }
